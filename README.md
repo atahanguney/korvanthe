@@ -45,7 +45,19 @@ they're low on health, when they buy something, when they run into their rival. 
 Ctrl+2 is a taunt.
 
 The map has jungle camps, a dragon and a leviathan. For a quicker game there's a single-lane mode where
-everyone gets a random champion. 58 items, and bots on three difficulty levels.
+everyone gets a random champion. There are 58 items.
+
+You can see attacks coming. When an enemy is about to dash, their path and landing spot light up red on the
+ground, and the name of the ability shows over their head. If you die, the death screen lists what hit you.
+
+![Ren about to dash at the player](images/warning.png)
+
+Items show what they do. The shop compares your stats before and after a purchase, and damage or healing
+from an item pops up with its icon.
+
+![The shop](images/shop.png)
+
+Bots come in three levels. Easy is for your first match, Normal trades and backs off, Hard doesn't let go.
 
 Hold **G** to open the ping wheel (danger, on my way, enemy missing, help) or **Alt+click** to mark a spot.
 Only your team sees pings.
