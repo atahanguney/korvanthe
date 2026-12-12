@@ -1,0 +1,11 @@
+Korvanthe
+Copyright (c) 2026 atahanguney. All rights reserved.
+
+Anyone may download and play the published game for free. No permission is granted to copy,
+modify, redistribute, sell or sublicense the game or any part of it.
+
+Third-party parts keep their own licenses:
+- three.js, Electron, Trystero and ws: MIT License
+- 3D models, animations and sound effects: CC0 1.0 (Quaternius, Kenney and others)
+- Barlow and Cinzel fonts: SIL Open Font License 1.1
+- Voice lines generated with Kokoro-82M: Apache License 2.0

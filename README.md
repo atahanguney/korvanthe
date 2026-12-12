@@ -1,0 +1,71 @@
+# Korvanthe
+
+Five against five on a three-lane map. Pick a champion, hold your lane, take the jungle, fight the dragon
+when your team is ready, and keep pushing until the enemy nexus falls. Free, for Windows.
+
+![Korvanthe](images/keyart.jpg)
+
+## Download
+
+[Get the latest installer](https://github.com/atahanguney/korvanthe/releases/latest) and run it.
+You need Windows 10 or 11 (64-bit) and about 450 MB of free space. Any graphics card from the last ten
+years will do.
+
+The installer isn't code-signed, so the first time you run it Windows will probably say "Windows protected
+your PC". Click **More info**, then **Run anyway**. It also asks for admin rights, because it installs for
+every user on the PC and adds a firewall rule so you can host games.
+
+## Playing online
+
+Click **Play online**, then **Find a match**. You either land in an open lobby or start one yourself, and
+bots take any empty seats. There's no server address to type and no port to open.
+
+To play with people you know, swap friend codes (they look like `K7QF-2M9D`). Once you've added each other
+you can see when they're on, jump into their lobby or invite them into yours. **Lobby for friends** keeps
+strangers out.
+
+Your friend code and friend list are stored on your PC. If you move to another computer, take your
+**Profile key** with you.
+
+Matches are peer to peer, so players in the same match can see each other's IP address. Some school, work
+and mobile networks block that kind of connection. If you're on one, use **Host for friends** in the
+launcher instead.
+
+## The game
+
+There are 29 champions, each with a passive and four abilities. They talk: when they get a kill, when
+they're low on health, when they buy something, when they run into their rival. Ctrl+1 tells a joke,
+Ctrl+2 is a taunt.
+
+The map has jungle camps, a dragon and a leviathan. For a quicker game there's a single-lane mode where
+everyone gets a random champion. 58 items, and bots on three difficulty levels.
+
+Hold **G** to open the ping wheel (danger, on my way, enemy missing, help) or **Alt+click** to mark a spot.
+Only your team sees pings.
+
+![The dragon](images/dragon.png)
+
+## Controls
+
+| Key | Action |
+|---|---|
+| Right click | Move / attack |
+| Q W E R | Abilities (hold to aim) |
+| Ctrl+Q/W/E/R | Level up an ability |
+| D / F | Summoner spells |
+| B | Recall |
+| P | Shop |
+| Tab | Scoreboard |
+| Space | Center the camera |
+| G / Alt+click | Ping |
+
+## Credits
+
+Characters and animations by Quaternius (CC0). Sound effects from Kenney and other CC0 packs. Fonts:
+Barlow and Cinzel (SIL Open Font License). The voices were generated with Kokoro-82M (Apache 2.0); no real
+person's voice was recorded or cloned. Made with three.js, Electron and Trystero.
+
+## License
+
+Free to download and play. Korvanthe is not open source and all rights are reserved, see
+[LICENSE](LICENSE).
