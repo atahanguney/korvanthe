@@ -7,7 +7,7 @@ when your team is ready, and keep pushing until the enemy nexus falls. Free, for
 
 ## Download
 
-[Get the latest installer](https://github.com/atahanguney/korvanthe/releases/latest) and run it.
+[Download Korvanthe-Setup.exe](https://github.com/atahanguney/korvanthe/releases/latest/download/Korvanthe-Setup.exe) and run it.
 You need Windows 10 or 11 (64-bit) and about 450 MB of free space. Any graphics card from the last ten
 years will do.
 
