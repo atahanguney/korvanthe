@@ -31,6 +31,13 @@ Matches are peer to peer, so players in the same match can see each other's IP a
 and mobile networks block that kind of connection. If you're on one, use **Host for friends** in the
 launcher instead.
 
+## The player count
+
+The **Play online** screen shows how many people are online right now. To count that, the game tells a small
+server that it's open. The server keeps a random number made on your PC, the game version, your country, the
+days you opened the game and whether you went online. No name, no friend code, and your IP address isn't
+stored. Untick **Count me in the number of players** in Settings and your records are deleted.
+
 ## The game
 
 There are 29 champions, each with a passive and four abilities. They talk: when they get a kill, when
